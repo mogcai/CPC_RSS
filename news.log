@@ -32436,3 +32436,70 @@
 2026-11-30 05:50:02 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/11/30。
 2026-11-30 05:50:03 - ERROR - ❌ 2026/11/30 連線失敗: 202
 2026-11-30 05:50:04 - ERROR - ❌ 2026/11/29 連線失敗: 202
+2026-11-30 18:07:59 - INFO - 🚀 爬取《Hoje Macau》程式啟動。目前設定日期: 2026/11/30。
+2026-11-30 18:08:00 - INFO - 成功獲取 2026/11/30 數據，當日有20條新聞。
+2026-11-30 18:08:00 - INFO - 正在爬取1/0則新聞。
+2026-11-30 18:08:01 - INFO - ✅ 成功獲取: Torneio de Soberania | Manhão destaca celebração da transferência。
+2026-11-30 18:08:03 - INFO - 正在爬取2/0則新聞。
+2026-11-30 18:08:03 - INFO - ✅ 成功獲取: Peru | Mais de 600 tarântulas e escorpiões vivos encontrados em malas de turistas chineses。
+2026-11-30 18:08:05 - INFO - 正在爬取3/0則新聞。
+2026-11-30 18:08:06 - INFO - ✅ 成功獲取: Samsung | Primeiro robô humanoide apresentado em Janeiro。
+2026-11-30 18:08:07 - INFO - 正在爬取4/0則新聞。
+2026-11-30 18:08:08 - INFO - ✅ 成功獲取: A cadeira não está vazia。
+2026-11-30 18:08:10 - INFO - 正在爬取5/0則新聞。
+2026-11-30 18:08:10 - INFO - ✅ 成功獲取: Creative Macau | Liesl Lee apresenta hoje mostra de pintura。
+2026-11-30 18:08:12 - INFO - 正在爬取6/0則新聞。
+2026-11-30 18:08:13 - INFO - ✅ 成功獲取: “Open House Macau” | Programa inclui visitas à Hospedaria San Va ou ao jornal Va Kio。
+2026-11-30 18:08:14 - INFO - 正在爬取7/0則新聞。
+2026-11-30 18:08:15 - INFO - ✅ 成功獲取: Salman Rushdie apresentou novo livro no México。
+2026-11-30 18:08:16 - INFO - 正在爬取8/0則新聞。
+2026-11-30 18:08:17 - INFO - ✅ 成功獲取: Futebol feminino | Portugueses descobrem melhores condições e mais adeptos。
+2026-11-30 18:08:19 - INFO - 正在爬取9/0則新聞。
+2026-11-30 18:08:20 - INFO - ✅ 成功獲取: Taiwan | China alerta que mudanças políticas não impedem reunificação “inevitável”。
+2026-11-30 18:08:21 - INFO - 正在爬取10/0則新聞。
+2026-11-30 18:08:22 - INFO - ✅ 成功獲取: Hong Kong | Revistas mais de 1.800 leis do período colonial britânico。
+2026-11-30 18:08:23 - INFO - 正在爬取11/0則新聞。
+2026-11-30 18:08:24 - INFO - ✅ 成功獲取: O Pico Feilai Que Chegou Voando e a Cascata de Zhu Fu。
+2026-11-30 18:08:26 - INFO - 正在爬取12/0則新聞。
+2026-11-30 18:08:26 - INFO - ✅ 成功獲取: Turismo | Ligação a Guangzhou aproxima Macau do mercado russo。
+2026-11-30 18:08:28 - INFO - 正在爬取13/0則新聞。
+2026-11-30 18:08:29 - INFO - ✅ 成功獲取: Economia | Sector não-jogo representa 55,4% da riqueza criada em 2025。
+2026-11-30 18:08:30 - INFO - 正在爬取14/0則新聞。
+2026-11-30 18:08:31 - INFO - ✅ 成功獲取: AMCM | Mais investimento no exterior no primeiro semestre。
+2026-11-30 18:08:33 - INFO - 正在爬取15/0則新聞。
+2026-11-30 18:08:33 - INFO - ✅ 成功獲取: Trabalho | Número de residentes desempregados aumenta。
+2026-11-30 18:08:35 - INFO - 正在爬取16/0則新聞。
+2026-11-30 18:08:36 - INFO - ✅ 成功獲取: Parlamento Europeu | RAEM condena resolução sobre Au Kam San。
+2026-11-30 18:08:37 - INFO - 正在爬取17/0則新聞。
+2026-11-30 18:08:38 - INFO - ✅ 成功獲取: Quadros qualificados | Governo promete “mecanismo mais flexível”。
+2026-11-30 18:08:39 - INFO - 正在爬取18/0則新聞。
+2026-11-30 18:08:40 - INFO - ✅ 成功獲取: Educação | Duas escolas vão fundir-se em 2027。
+2026-11-30 18:08:42 - INFO - 正在爬取19/0則新聞。
+2026-11-30 18:08:42 - INFO - ✅ 成功獲取: LAG | Governo cria oito postos de apoio à saúde mental。
+2026-11-30 18:08:44 - INFO - 正在爬取20/0則新聞。
+2026-11-30 18:08:45 - INFO - ✅ 成功獲取: Comércio | Miss Ásia-Pacífico vende cerveja portuguesa no TikTok chinês。
+2026-11-30 18:08:46 - INFO - ✅ 成功保存: Hoje_Macau.xml。
+2026-11-30 18:08:47 - INFO - 🚀 爬取《Jornal Tribunal de Macau》程式啟動。目前設定日期: 2026/11/30。
+2026-11-30 18:08:47 - ERROR - ❌ 2026/11/30 連線失敗: 403
+2026-11-30 18:08:47 - INFO - 成功獲取 2026/11/30 數據，當日有0條新聞。
+2026-11-30 18:08:47 - WARNING - ⚠️ 當日沒有新聞。
+2026-11-30 18:08:47 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/11/30。
+2026-11-30 18:08:49 - ERROR - ❌ 2026/11/30 連線失敗: 403
+2026-11-30 18:08:49 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/11/29。
+2026-11-30 18:08:53 - ERROR - ❌ 2026/11/29 連線失敗: 403
+2026-11-30 18:08:53 - INFO - ⚠️ 當日沒有新聞。
+2026-11-30 18:08:54 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/11/30。
+2026-11-30 18:08:56 - INFO - ✅ 成功獲取 2026/11/30 數據，當日有6條新聞。
+2026-11-30 18:08:57 - ERROR - ❌ 2026/11/29 連線失敗: 404
+2026-11-30 18:08:57 - INFO - 正在爬取1/6則新聞。
+2026-11-30 18:08:59 - INFO - ✅ 成功獲取: 聖公會攜手美高梅舉辦兒童健康發展日  連續六年推動社區共融。
+2026-11-30 18:08:59 - INFO - 正在爬取2/6則新聞。
+2026-11-30 18:09:00 - INFO - ✅ 成功獲取: 國務院公布《跨境賭博防治條例》  明年元旦起正式施行。
+2026-11-30 18:09:00 - INFO - 正在爬取3/6則新聞。
+2026-11-30 18:09:02 - INFO - ✅ 成功獲取: 永利連奪內地多項業界權威大獎 彰顯餐飲酒店及品牌傳訊卓越實力。
+2026-11-30 18:09:02 - INFO - 正在爬取4/6則新聞。
+2026-11-30 18:09:03 - INFO - ✅ 成功獲取: Smart Gaming Tables at Paradise City Outperform Traditional Tables in Revenue。
+2026-11-30 18:09:03 - INFO - 正在爬取5/6則新聞。
+2026-11-30 18:09:04 - INFO - ✅ 成功獲取: 深化警企協作防線 捕狼2026聯合演練達預期目的。
+2026-11-30 18:09:04 - INFO - 正在爬取6/6則新聞。
+2026-11-30 18:09:06 - INFO - ✅ 成功獲取: Genting 3Q Revenue Surpasses RM8 Billion as US and Bahamas Business Surges 76%。
