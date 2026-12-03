@@ -32646,3 +32646,78 @@
 2026-12-02 14:50:03 - INFO - 正在爬取6/6則新聞。
 2026-12-02 14:51:38 - ERROR - ❌ 文章連線失敗: 504, https://www.allinmedia.com.hk/2026/12/01/%e6%be%b3%e5%a8%9b%e7%b6%9c%e5%90%88%e5%a4%a5%e5%8b%9e%e5%b7%a5%e5%b1%80%e8%be%a6%e8%81%b7%e5%ae%89%e5%81%a5%e5%ba%b7%e9%97%9c%e6%87%b7%e5%98%89%e5%b9%b4%e8%8f%af-%e5%85%b1%e5%bb%ba%e5%ae%89%e5%85%a8/
 2026-12-02 14:51:38 - INFO - ✅ 成功獲取: NA。
+2026-12-03 19:14:26 - INFO - 🚀 爬取《Hoje Macau》程式啟動。目前設定日期: 2026/12/03。
+2026-12-03 19:14:28 - INFO - 成功獲取 2026/12/03 數據，當日有18條新聞。
+2026-12-03 19:14:28 - INFO - 正在爬取1/0則新聞。
+2026-12-03 19:14:29 - INFO - ✅ 成功獲取: Espaço | Pentágono confirma teste chinês de sistema de armas no espaço。
+2026-12-03 19:14:30 - INFO - 正在爬取2/0則新聞。
+2026-12-03 19:14:31 - INFO - ✅ 成功獲取: Curtas ‘online’ | China quer menos dramas de amor com magnatas。
+2026-12-03 19:14:33 - INFO - 正在爬取3/0則新聞。
+2026-12-03 19:14:33 - INFO - ✅ 成功獲取: Hengqin excluído do novo Código do Procedimento Administrativo。
+2026-12-03 19:14:35 - INFO - 正在爬取4/0則新聞。
+2026-12-03 19:14:36 - INFO - ✅ 成功獲取: O império que nunca aprendeu a partir。
+2026-12-03 19:14:37 - INFO - 正在爬取5/0則新聞。
+2026-12-03 19:14:38 - INFO - ✅ 成功獲取: Encontro | Xi anuncia “acordos importantes” com Kim Jong-un durante visita “histórica”。
+2026-12-03 19:14:39 - INFO - 正在爬取6/0則新聞。
+2026-12-03 19:14:40 - INFO - ✅ 成功獲取: Li Qiang apela ao FMI e ao Banco Mundial para acelerar reformas e reduzir ameaças。
+2026-12-03 19:14:42 - INFO - 正在爬取7/0則新聞。
+2026-12-03 19:14:42 - INFO - ✅ 成功獲取: Literatura | Escolas lusófonas recebem caixa com nove autores。
+2026-12-03 19:14:44 - INFO - 正在爬取8/0則新聞。
+2026-12-03 19:14:45 - INFO - ✅ 成功獲取: Bienal de Dafen | Fátima Sardinha volta a expor na China。
+2026-12-03 19:14:46 - INFO - 正在爬取9/0則新聞。
+2026-12-03 19:14:47 - INFO - ✅ 成功獲取: “Feeeel Macau” | Designers exploram tema da IA em nova mostra。
+2026-12-03 19:14:48 - INFO - 正在爬取10/0則新聞。
+2026-12-03 19:14:49 - INFO - ✅ 成功獲取: Festival da Gastronomia | Confirmado caso de gastroenterite com 39 infectados。
+2026-12-03 19:14:51 - INFO - 正在爬取11/0則新聞。
+2026-12-03 19:14:51 - INFO - ✅ 成功獲取: Bolsa | Concessionárias desvalorizaram 3,17%。
+2026-12-03 19:14:53 - INFO - 正在爬取12/0則新聞。
+2026-12-03 19:14:54 - INFO - ✅ 成功獲取: Artistas | Associação pede racionalidade e segurança。
+2026-12-03 19:14:55 - INFO - 正在爬取13/0則新聞。
+2026-12-03 19:14:56 - INFO - ✅ 成功獲取: Seaport Research | Receitas de jogo devem crescer 0,3% este ano。
+2026-12-03 19:14:57 - INFO - 正在爬取14/0則新聞。
+2026-12-03 19:14:58 - INFO - ✅ 成功獲取: DICJ | Pun Keng Sang foi nomeado director substituto por Dora Ng。
+2026-12-03 19:15:00 - INFO - 正在爬取15/0則新聞。
+2026-12-03 19:15:00 - INFO - ✅ 成功獲取: Vistos | Prolongada isenção para portugueses até 2028。
+2026-12-03 19:15:02 - INFO - 正在爬取16/0則新聞。
+2026-12-03 19:15:03 - INFO - ✅ 成功獲取: Tecnologia | Empresa apresenta próteses controladas por sinais cerebrais。
+2026-12-03 19:15:04 - INFO - 正在爬取17/0則新聞。
+2026-12-03 19:15:05 - INFO - ✅ 成功獲取: Parque Ciên-Tec | Instituto de Pequim ganha adjudicação de 482 milhões。
+2026-12-03 19:15:06 - INFO - 正在爬取18/0則新聞。
+2026-12-03 19:15:07 - INFO - ✅ 成功獲取: USJ | Paul Pun distinguido com doutoramento honoris causa。
+2026-12-03 19:15:09 - INFO - ✅ 成功保存: Hoje_Macau.xml。
+2026-12-03 19:15:09 - INFO - 🚀 爬取《Jornal Tribunal de Macau》程式啟動。目前設定日期: 2026/12/03。
+2026-12-03 19:15:09 - ERROR - ❌ 2026/12/03 連線失敗: 403
+2026-12-03 19:15:09 - INFO - 成功獲取 2026/12/03 數據，當日有0條新聞。
+2026-12-03 19:15:09 - WARNING - ⚠️ 當日沒有新聞。
+2026-12-03 19:15:10 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/12/03。
+2026-12-03 19:15:12 - ERROR - ❌ 2026/12/03 連線失敗: 403
+2026-12-03 19:15:12 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/12/02。
+2026-12-03 19:15:14 - ERROR - ❌ 2026/12/02 連線失敗: 403
+2026-12-03 19:15:14 - INFO - ⚠️ 當日沒有新聞。
+2026-12-03 19:15:16 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/12/03。
+2026-12-03 19:15:17 - INFO - ✅ 成功獲取 2026/12/03 數據，當日有6條新聞。
+2026-12-03 19:15:19 - INFO - ✅ 成功獲取 2026/12/02 數據，當日有12條新聞。
+2026-12-03 19:15:19 - INFO - 正在爬取1/12則新聞。
+2026-12-03 19:15:20 - INFO - ✅ 成功獲取: 南韓券商看好兩大賭場營運商明年業績 中國VIP博彩需求成變數。
+2026-12-03 19:15:20 - INFO - 正在爬取2/12則新聞。
+2026-12-03 19:15:22 - INFO - ✅ 成功獲取: 金沙連奪彭博領先企業兩大殊榮  推動社區共融與員工福祉。
+2026-12-03 19:15:22 - INFO - 正在爬取3/12則新聞。
+2026-12-03 19:15:24 - INFO - ✅ 成功獲取: 新濠辦第三屆可持續發展烹飪賽  跨界合作推動綠色餐飲與海洋保育。
+2026-12-03 19:15:24 - INFO - 正在爬取4/12則新聞。
+2026-12-03 19:15:25 - INFO - ✅ 成功獲取: 跨境賭博防治條例明確不適用於港澳  學者業界料長遠利好客源回流。
+2026-12-03 19:15:25 - INFO - 正在爬取5/12則新聞。
+2026-12-03 19:15:27 - INFO - ✅ 成功獲取: 銀河愛奇藝聯手呈獻娛樂盛典  2026愛奇藝尖叫之夜重磅回歸。
+2026-12-03 19:15:27 - INFO - 正在爬取6/12則新聞。
+2026-12-03 19:15:29 - INFO - ✅ 成功獲取: 澳娛辦負責任博彩總結暨答謝禮  全年活動觸及逾627萬人次。
+2026-12-03 19:15:29 - INFO - 正在爬取7/12則新聞。
+2026-12-03 19:15:30 - INFO - ✅ 成功獲取: Macao November Gross Gaming Revenue Drops 11% YoY to MOP 18.774 Billion; Citi Cuts December Forecast to MOP 20.5 Billion。
+2026-12-03 19:15:30 - INFO - 正在爬取8/12則新聞。
+2026-12-03 19:15:32 - INFO - ✅ 成功獲取: 潘勁生獲任澳門博監局代局長。
+2026-12-03 19:15:32 - INFO - 正在爬取9/12則新聞。
+2026-12-03 19:15:34 - INFO - ✅ 成功獲取: National Gold Medalist Athletes’ Visit to Macao Kicks Off on Dec 11 as Star Gymnastics Squad and Olympic Greats Gather in the City。
+2026-12-03 19:15:34 - INFO - 正在爬取10/12則新聞。
+2026-12-03 19:15:35 - INFO - ✅ 成功獲取: 負責任博彩推廣2026圓滿閉幕 明年加強女性及長者群體宣傳教育。
+2026-12-03 19:15:35 - INFO - 正在爬取11/12則新聞。
+2026-12-03 19:15:37 - INFO - ✅ 成功獲取: 澳門11月賭收187.7億按年跌11%  花旗削12月預測至205億。
+2026-12-03 19:15:37 - INFO - 正在爬取12/12則新聞。
+2026-12-03 19:15:38 - INFO - ✅ 成功獲取: 訪澳國家金牌運動員陣容升級 李小鵬劉璇等10位傳奇名將助陣。
