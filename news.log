@@ -33345,3 +33345,56 @@
 2026-12-13 20:47:22 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/12/13。
 2026-12-13 20:47:24 - ERROR - ❌ 2026/12/13 連線失敗: 404
 2026-12-13 20:47:25 - ERROR - ❌ 2026/12/12 連線失敗: 404
+2026-12-14 12:03:29 - INFO - 🚀 爬取《Hoje Macau》程式啟動。目前設定日期: 2026/12/14。
+2026-12-14 12:03:30 - INFO - 成功獲取 2026/12/14 數據，當日有19條新聞。
+2026-12-14 12:03:30 - INFO - 正在爬取1/0則新聞。
+2026-12-14 12:03:30 - INFO - ✅ 成功獲取: Dia Nacional | Lançada obra sobre celebrações。
+2026-12-14 12:03:32 - INFO - 正在爬取2/0則新聞。
+2026-12-14 12:03:32 - INFO - ✅ 成功獲取: G20 | Lula reúne-se com líderes do Canadá e México e China。
+2026-12-14 12:03:34 - INFO - 正在爬取3/0則新聞。
+2026-12-14 12:03:34 - INFO - ✅ 成功獲取: Pyongyang diz que vai transformar em “alvos” bases japonesas com mísseis de longo alcance。
+2026-12-14 12:03:36 - INFO - 正在爬取4/0則新聞。
+2026-12-14 12:03:36 - INFO - ✅ 成功獲取: Celebração do 27º Aniversário da Região Administrativa Especial de Macau。
+2026-12-14 12:03:38 - INFO - 正在爬取5/0則新聞。
+2026-12-14 12:03:38 - INFO - ✅ 成功獲取: Casa Garden | Mostra de Julia Lam para ver até Janeiro。
+2026-12-14 12:03:40 - INFO - 正在爬取6/0則新聞。
+2026-12-14 12:03:40 - INFO - ✅ 成功獲取: Xing Danwen, artista: “As mulheres são mais fortes que os homens”。
+2026-12-14 12:03:42 - INFO - 正在爬取7/0則新聞。
+2026-12-14 12:03:42 - INFO - ✅ 成功獲取: Automóveis | Pequim pede explicações a fabricantes dos EUA。
+2026-12-14 12:03:44 - INFO - 正在爬取8/0則新聞。
+2026-12-14 12:03:44 - INFO - ✅ 成功獲取: China assinala 89.º aniversário do massacre de Nanjing em contexto de tensões com Japão。
+2026-12-14 12:03:46 - INFO - 正在爬取9/0則新聞。
+2026-12-14 12:03:46 - INFO - ✅ 成功獲取: Diplomacia | MNE pede ao conselheiro de segurança britânico “novo nível” nas relações。
+2026-12-14 12:03:48 - INFO - 正在爬取10/0則新聞。
+2026-12-14 12:03:48 - INFO - ✅ 成功獲取: Os Song no Sul: A Onda Veloz e a Calma dos Búfalos。
+2026-12-14 12:03:50 - INFO - 正在爬取11/0則新聞。
+2026-12-14 12:03:50 - INFO - ✅ 成功獲取: Furto | Confirmada pena de quatro anos de prisão。
+2026-12-14 12:03:52 - INFO - 正在爬取12/0則新聞。
+2026-12-14 12:03:52 - INFO - ✅ 成功獲取: Ciberataques | Polícia Judiciária apela a reforço da segurança。
+2026-12-14 12:03:54 - INFO - 正在爬取13/0則新聞。
+2026-12-14 12:03:54 - INFO - ✅ 成功獲取: Gripe | Casos diminuíram nas últimas duas semanas。
+2026-12-14 12:03:55 - INFO - 正在爬取14/0則新聞。
+2026-12-14 12:03:56 - INFO - ✅ 成功獲取: PIB | Joey Lao estima crescimento entre 0,5 e 2%。
+2026-12-14 12:03:57 - INFO - 正在爬取15/0則新聞。
+2026-12-14 12:03:58 - INFO - ✅ 成功獲取: Lago Sai Van | Passagem superior vai custar entre 11 e 18 milhões。
+2026-12-14 12:03:59 - INFO - 正在爬取16/0則新聞。
+2026-12-14 12:04:00 - INFO - ✅ 成功獲取: Finanças | Despesa pública caiu 3,3% nos primeiros 11 meses de 2026。
+2026-12-14 12:04:01 - INFO - 正在爬取17/0則新聞。
+2026-12-14 12:04:02 - INFO - ✅ 成功獲取: CCAC admite “revisão global do sistema jurídico-penal” na RAEM。
+2026-12-14 12:04:03 - INFO - 正在爬取18/0則新聞。
+2026-12-14 12:04:04 - INFO - ✅ 成功獲取: Comboios | Sam enaltece ligação entre Hengqin e Hezhou。
+2026-12-14 12:04:05 - INFO - 正在爬取19/0則新聞。
+2026-12-14 12:04:06 - INFO - ✅ 成功獲取: Nicole Tung, fotojornalista: “Quem mais sofre não tem agenda política”。
+2026-12-14 12:04:07 - INFO - ✅ 成功保存: Hoje_Macau.xml。
+2026-12-14 12:04:08 - INFO - 🚀 爬取《Jornal Tribunal de Macau》程式啟動。目前設定日期: 2026/12/14。
+2026-12-14 12:04:08 - ERROR - ❌ 2026/12/14 連線失敗: 403
+2026-12-14 12:04:08 - INFO - 成功獲取 2026/12/14 數據，當日有0條新聞。
+2026-12-14 12:04:08 - WARNING - ⚠️ 當日沒有新聞。
+2026-12-14 12:04:08 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/12/14。
+2026-12-14 12:04:10 - ERROR - ❌ 2026/12/14 連線失敗: 403
+2026-12-14 12:04:10 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/12/13。
+2026-12-14 12:04:12 - ERROR - ❌ 2026/12/13 連線失敗: 403
+2026-12-14 12:04:12 - INFO - ⚠️ 當日沒有新聞。
+2026-12-14 12:04:14 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/12/14。
+2026-12-14 12:04:15 - ERROR - ❌ 2026/12/14 連線失敗: 202
+2026-12-14 12:04:16 - ERROR - ❌ 2026/12/13 連線失敗: 202
