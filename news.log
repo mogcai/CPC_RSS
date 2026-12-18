@@ -33792,3 +33792,58 @@
 2026-12-17 21:44:34 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/12/17。
 2026-12-17 21:44:34 - ERROR - ❌ 2026/12/17 連線失敗: 202
 2026-12-17 21:44:34 - ERROR - ❌ 2026/12/16 連線失敗: 202
+2026-12-18 03:42:01 - INFO - 🚀 爬取《Hoje Macau》程式啟動。目前設定日期: 2026/12/18。
+2026-12-18 03:42:02 - INFO - 成功獲取 2026/12/18 數據，當日有20條新聞。
+2026-12-18 03:42:02 - INFO - 正在爬取1/0則新聞。
+2026-12-18 03:42:03 - INFO - ✅ 成功獲取: EUA | Quatro estados processam grandes empresas de IA。
+2026-12-18 03:42:04 - INFO - 正在爬取2/0則新聞。
+2026-12-18 03:42:05 - INFO - ✅ 成功獲取: Cinco detidos no Japão após falecimento de militar em alegado treino de tortura。
+2026-12-18 03:42:07 - INFO - 正在爬取3/0則新聞。
+2026-12-18 03:42:07 - INFO - ✅ 成功獲取: A História não se transforma em fumo。
+2026-12-18 03:42:09 - INFO - 正在爬取4/0則新聞。
+2026-12-18 03:42:10 - INFO - ✅ 成功獲取: Senado das Filipinas aprovou destituição da vice-Presidente Sara Duterte。
+2026-12-18 03:42:11 - INFO - 正在爬取5/0則新聞。
+2026-12-18 03:42:12 - INFO - ✅ 成功獲取: Segurança | Criados centros para vigiar objectos espaciais e gerir emergências。
+2026-12-18 03:42:13 - INFO - 正在爬取6/0則新聞。
+2026-12-18 03:42:14 - INFO - ✅ 成功獲取: EUA levantam proibição de importação de bicicletas Giant。
+2026-12-18 03:42:16 - INFO - 正在爬取7/0則新聞。
+2026-12-18 03:42:16 - INFO - ✅ 成功獲取: Hong Kong | Homem acusado de apelo a boicote eleitoral nas redes sociais。
+2026-12-18 03:42:18 - INFO - 正在爬取8/0則新聞。
+2026-12-18 03:42:19 - INFO - ✅ 成功獲取: Creative Macau | Revelados “diálogos” artísticos da UM。
+2026-12-18 03:42:20 - INFO - 正在爬取9/0則新聞。
+2026-12-18 03:42:21 - INFO - ✅ 成功獲取: Museu Marítimo apresenta história do comércio naval。
+2026-12-18 03:42:22 - INFO - 正在爬取10/0則新聞。
+2026-12-18 03:42:23 - INFO - ✅ 成功獲取: Exposição | Colecção de arte chinesa de Pessanha em Coimbra。
+2026-12-18 03:42:25 - INFO - 正在爬取11/0則新聞。
+2026-12-18 03:42:25 - INFO - ✅ 成功獲取: Habitação | Preços em espiral negativa e mercado com mais transacções。
+2026-12-18 03:42:27 - INFO - 正在爬取12/0則新聞。
+2026-12-18 03:42:28 - INFO - ✅ 成功獲取: Porto Interior | Pedida continuação de incentivos ao consumo。
+2026-12-18 03:42:29 - INFO - 正在爬取13/0則新聞。
+2026-12-18 03:42:30 - INFO - ✅ 成功獲取: Zhuhai | Zhao Li investigado por violar disciplina partidária。
+2026-12-18 03:42:31 - INFO - 正在爬取14/0則新聞。
+2026-12-18 03:42:32 - INFO - ✅ 成功獲取: Terrenos | Governo insiste que espaços de lazer são prioridade。
+2026-12-18 03:42:34 - INFO - 正在爬取15/0則新聞。
+2026-12-18 03:42:34 - INFO - ✅ 成功獲取: Bairros antigos | Lei Wun Kong propõe “micro-renovação”。
+2026-12-18 03:42:36 - INFO - 正在爬取16/0則新聞。
+2026-12-18 03:42:37 - INFO - ✅ 成功獲取: Idosos | O Lam destaca aposta em cuidados com recurso à tecnologia。
+2026-12-18 03:42:38 - INFO - 正在爬取17/0則新聞。
+2026-12-18 03:42:39 - INFO - ✅ 成功獲取: Maratona | Leong Sun Iok quer aumentar atractividade turística。
+2026-12-18 03:42:41 - INFO - 正在爬取18/0則新聞。
+2026-12-18 03:42:41 - INFO - ✅ 成功獲取: Estafetas | Nick Lei quer legislação urgentemente。
+2026-12-18 03:42:43 - INFO - 正在爬取19/0則新聞。
+2026-12-18 03:42:44 - INFO - ✅ 成功獲取: Economia | Deputados criticam modelo de apoio a pequenas e médias empresas。
+2026-12-18 03:42:45 - INFO - 正在爬取20/0則新聞。
+2026-12-18 03:42:46 - INFO - ✅ 成功獲取: Coutinho diz que modelo de investimentos não-jogo está a esgotar-se。
+2026-12-18 03:42:47 - INFO - ✅ 成功保存: Hoje_Macau.xml。
+2026-12-18 03:42:48 - INFO - 🚀 爬取《Jornal Tribunal de Macau》程式啟動。目前設定日期: 2026/12/18。
+2026-12-18 03:42:48 - ERROR - ❌ 2026/12/18 連線失敗: 403
+2026-12-18 03:42:48 - INFO - 成功獲取 2026/12/18 數據，當日有0條新聞。
+2026-12-18 03:42:48 - WARNING - ⚠️ 當日沒有新聞。
+2026-12-18 03:42:48 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/12/18。
+2026-12-18 03:42:50 - ERROR - ❌ 2026/12/18 連線失敗: 403
+2026-12-18 03:42:50 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/12/17。
+2026-12-18 03:42:52 - ERROR - ❌ 2026/12/17 連線失敗: 403
+2026-12-18 03:42:52 - INFO - ⚠️ 當日沒有新聞。
+2026-12-18 03:42:56 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/12/18。
+2026-12-18 03:42:59 - ERROR - ❌ 2026/12/18 連線失敗: 500
+2026-12-18 03:42:59 - ERROR - ❌ 2026/12/17 連線失敗: 500
