@@ -34171,3 +34171,54 @@
 2026-12-20 03:21:54 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/12/20。
 2026-12-20 03:22:00 - ERROR - ❌ 2026/12/20 連線失敗: 404
 2026-12-20 03:22:02 - ERROR - ❌ 2026/12/19 連線失敗: 404
+2026-12-20 11:30:24 - INFO - 🚀 爬取《Hoje Macau》程式啟動。目前設定日期: 2026/12/20。
+2026-12-20 11:30:26 - INFO - 成功獲取 2026/12/20 數據，當日有18條新聞。
+2026-12-20 11:30:26 - INFO - 正在爬取1/0則新聞。
+2026-12-20 11:30:26 - INFO - ✅ 成功獲取: Hokkaido | Sismo de magnitude 7,2 abala ilha japonesa。
+2026-12-20 11:30:28 - INFO - 正在爬取2/0則新聞。
+2026-12-20 11:30:28 - INFO - ✅ 成功獲取: Medalhas | Dois lusodescendentes distinguidos。
+2026-12-20 11:30:30 - INFO - 正在爬取3/0則新聞。
+2026-12-20 11:30:30 - INFO - ✅ 成功獲取: Wei Jizhong e Macau: uma amizade que abriu caminhos。
+2026-12-20 11:30:31 - INFO - 正在爬取4/0則新聞。
+2026-12-20 11:30:32 - INFO - ✅ 成功獲取: Automóveis | JAC e Huawei recolhem mais de 25 mil veículos por defeito nos travões。
+2026-12-20 11:30:33 - INFO - 正在爬取5/0則新聞。
+2026-12-20 11:30:34 - INFO - ✅ 成功獲取: MNE | Pequim acusa Tóquio de ameaçar estabilidade regional。
+2026-12-20 11:30:35 - INFO - 正在爬取6/0則新聞。
+2026-12-20 11:30:36 - INFO - ✅ 成功獲取: Uma mesa sem cantos – Lugares e relações à volta de uma mesa。
+2026-12-20 11:30:37 - INFO - 正在爬取7/0則新聞。
+2026-12-20 11:30:38 - INFO - ✅ 成功獲取: “Travessias” com obras de O Chi Wai, Shen Yuan e René Tavares。
+2026-12-20 11:30:39 - INFO - 正在爬取8/0則新聞。
+2026-12-20 11:30:40 - INFO - ✅ 成功獲取: FRC | Estabelecida parceria com Instituto Goethe de Hong Kong。
+2026-12-20 11:30:41 - INFO - 正在爬取9/0則新聞。
+2026-12-20 11:30:42 - INFO - ✅ 成功獲取: Inflação | Preços com subida anual de 1,49%。
+2026-12-20 11:30:43 - INFO - 正在爬取10/0則新聞。
+2026-12-20 11:30:44 - INFO - ✅ 成功獲取: Zona A | Biblioteca de Tong Kai inaugurada na sexta-feira。
+2026-12-20 11:30:45 - INFO - 正在爬取11/0則新聞。
+2026-12-20 11:30:46 - INFO - ✅ 成功獲取: Turismo | Novo recorde anual de visitantes quase a ser atingido。
+2026-12-20 11:30:47 - INFO - 正在爬取12/0則新聞。
+2026-12-20 11:30:48 - INFO - ✅ 成功獲取: Segurança nacional | MP e defesa de Au Kam San recorrem de sentença。
+2026-12-20 11:30:49 - INFO - 正在爬取13/0則新聞。
+2026-12-20 11:30:50 - INFO - ✅ 成功獲取: AMCM | Banco da China fará compensação em RMB para PLP。
+2026-12-20 11:30:51 - INFO - 正在爬取14/0則新聞。
+2026-12-20 11:30:52 - INFO - ✅ 成功獲取: DSEDJ | Ciberataque pode ter divulgado dados de alunos。
+2026-12-20 11:30:53 - INFO - 正在爬取15/0則新聞。
+2026-12-20 11:30:54 - INFO - ✅ 成功獲取: EUA | Governo condena relatório do Congresso norte-americano sobre a China。
+2026-12-20 11:30:55 - INFO - 正在爬取16/0則新聞。
+2026-12-20 11:30:56 - INFO - ✅ 成功獲取: Hengqin | Pedidas novas políticas de emprego para jovens。
+2026-12-20 11:30:57 - INFO - 正在爬取17/0則新聞。
+2026-12-20 11:30:57 - INFO - ✅ 成功獲取: Timor-Leste | Primeiro-ministro visita Macau em 2027。
+2026-12-20 11:30:59 - INFO - 正在爬取18/0則新聞。
+2026-12-20 11:30:59 - INFO - ✅ 成功獲取: CCCM | 27 anos da RAEM celebrados em Lisboa。
+2026-12-20 11:31:01 - INFO - ✅ 成功保存: Hoje_Macau.xml。
+2026-12-20 11:31:01 - INFO - 🚀 爬取《Jornal Tribunal de Macau》程式啟動。目前設定日期: 2026/12/20。
+2026-12-20 11:31:02 - ERROR - ❌ 2026/12/20 連線失敗: 403
+2026-12-20 11:31:02 - INFO - 成功獲取 2026/12/20 數據，當日有0條新聞。
+2026-12-20 11:31:02 - WARNING - ⚠️ 當日沒有新聞。
+2026-12-20 11:31:02 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/12/20。
+2026-12-20 11:31:04 - ERROR - ❌ 2026/12/20 連線失敗: 403
+2026-12-20 11:31:04 - INFO - 🚀 爬取《Ponto Final》程式啟動。目前設定日期: 2026/12/19。
+2026-12-20 11:31:06 - ERROR - ❌ 2026/12/19 連線失敗: 403
+2026-12-20 11:31:06 - INFO - ⚠️ 當日沒有新聞。
+2026-12-20 11:31:08 - INFO - 🚀 爬取《All In Media》程式啟動。目前設定日期: 2026/12/20。
+2026-12-20 11:32:30 - ERROR - ❌ 2026/12/20 連線失敗: 504
+2026-12-20 11:34:18 - ERROR - ❌ 2026/12/19 連線失敗: 504
